@@ -1,4 +1,4 @@
-# Pet statistics
+# Mage Compendium - Pet statistics
 
 Sourced from [Mage Compendium - Pet statistics](http://web.archive.org/web/20010223160655/http://www.magecompendium.com:80/Pets/Pet_Statistics.htm)
 
